@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "W8_CW1", "W8_CW1.csproj", "{6C7A18CD-4945-4D9A-9F86-AB34147887DA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6C7A18CD-4945-4D9A-9F86-AB34147887DA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6C7A18CD-4945-4D9A-9F86-AB34147887DA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6C7A18CD-4945-4D9A-9F86-AB34147887DA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6C7A18CD-4945-4D9A-9F86-AB34147887DA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
